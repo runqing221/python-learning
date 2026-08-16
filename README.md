@@ -1,3 +1,8 @@
-# python-learning
+# Python Learning Notes
 
-一些 Python 基础练习，主要记录变量、列表、循环、条件判断、函数和简单的数据处理。
+A compact archive of foundational Python exercises covering variables, collections, control flow, functions, and small data-processing tasks.
+
+This repository documents early programming practice. My applied work is presented in:
+
+- [Exploratory Analysis of Laser Ablation Experiments](https://github.com/runqing221/data-analysis-lab)
+- [Random Forest Prediction of Laser Ablation Depth](https://github.com/runqing221/laser-ablation-ML)
